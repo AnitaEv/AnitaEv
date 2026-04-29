@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi there! I'm Anita 👋
 
-<!--
-**AnitaEv/AnitaEv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Я — инженер с системным подходом, переходящая в сферу DevSecOps. Мой бэкграунд в юриспруденции и промышленном строительстве (ПТО) приучил меня к железной дисциплине, работе с регламентами и глубокому анализу рисков. Сейчас я применяю эти навыки для построения безопасных и автоматизированных систем.
+---
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack I'm Working With:
+*   **OS:** Linux (Bash scripting, Administration)
+*   **Containers:** Docker, Docker Compose
+*   **Database:** SQL (Data analysis & Integrity)
+*   **VCS:** Git (GitHub, GitLab)
+*   **Security:** OWASP Top 10, Compliance as Code (in progress)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🏗 What I'm doing now:
+*   🎓 Studying **DevSecOps Engineering** (1st year).
+*   🚀 Automating routine tasks with **Bash**.
+*   📊 Solving complex **SQL** challenges for data auditing.
+*   🔒 Deep diving into **Container Security**.
+
+---
+
+### 📈 My Experience Bridge:
+*   **Law:** Risk assessment, compliance, and regulatory standards.
+*   **Civil Engineering (PTO):** Project lifecycle management and technical documentation control.
+*   **DevSecOps:** Merging these worlds to create secure, reliable infrastructure.
+
+---
+
+📫 **How to reach me:**
+*   **Telegram:** @Ani_nit
